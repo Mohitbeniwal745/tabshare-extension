@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TabShare</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Section: Paste Link -->
+    <h2>Import Tabs</h2>
+    <textarea id="importBox" placeholder="Paste shared link here"></textarea>
+    <div class="btn-row">
+      <button id="openAllBtn">Open All Tabs</button>
+      <button id="openSelectedBtn">Open Selected Tabs</button>
+    </div>
+    <div id="checkboxes"></div>
+    <button id="confirmSelectionBtn" class="hidden">Open Selected</button>
+    <div id="errorMsg"></div>
+
+    <!-- No divider here -->
+
+    <!-- Section: Share Link -->
+    <h2 class="section-gap">Share My Tabs</h2>
+    <button id="shareBtn">Generate Share Link</button>
+    <div id="shareResult" class="hidden">
+      <input type="text" id="shareLink" readonly />
+      <button id="copyBtn">Copy</button>
+      <span id="copyMsg"></span>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

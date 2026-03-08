@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "TabShare",
+  "version": "1.0",
+  "description": "Save and share all your open tabs through a single link. Reopen all or selected tabs effortlessly.",
+  "permissions": ["tabs", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
